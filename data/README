@@ -1,0 +1,36 @@
+# Data
+
+## Source
+**US Accidents (2016-2023)**, a countrywide car accident dataset collected by Sobhan Moosavi
+(49 US states, February 2016 to March 2023), from the Kaggle page:
+https://www.kaggle.com/datasets/sobhanmoosavi/us-accidents
+
+The full dataset has about 7.7 million rows (2.5 GB). This project uses the **500,000-row
+sample** provided by the author on the same Kaggle page.
+
+## Files in this folder
+- `US_Accidents_March23_sampled_500k.zip`: the sample (the notebook reads the zip directly with pandas).
+  (If the file is too big for GitHub, it is not in the repository: download it from Kaggle and put it here.)
+- `accidents_cleaned.csv` is **not** in the repository: it is rebuilt by the notebook.
+
+## How to get the data
+1. Open the Kaggle page above and download the sampled version (500k).
+2. Put the file in this `data/` folder, or next to the notebook (Google Colab: upload it when asked).
+3. The notebook looks for the file in these places, in order: next to the notebook, then `../data/`.
+
+## Columns
+46 columns: temporal (`Start_Time`, `End_Time`), spatial (`Start_Lat`, `Start_Lng`, `State`, `County`,
+`City`) and analytical (`Severity`, weather and road indicators). The meaning and the cleaning
+of each column are described in the notebook (section "Description of the dataset").
+
+## License and citation
+The dataset is distributed under **CC BY-NC-SA 4.0**, for non-commercial research and academic
+use only, and you must cite the following papers if you use it:
+
+- Moosavi, S., Samavatian, M. H., Parthasarathy, S., & Ramnath, R. (2019).
+  *A Countrywide Traffic Accident Dataset.* arXiv:1906.05409.
+- Moosavi, S., Samavatian, M. H., Parthasarathy, S., Teodorescu, R., & Ramnath, R. (2019).
+  *Accident Risk Prediction based on Heterogeneous Sparse Data: New Dataset and Insights.*
+  ACM SIGSPATIAL 2019. arXiv:1909.09638.
+
+The code of this repository is a student project; the data keeps the license of its authors.
