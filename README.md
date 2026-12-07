@@ -17,7 +17,6 @@ and a Dash dashboard.
 | `figures/` | Main charts |
 
 ## Main results
-## Main results
 
 | Question | Result |
 |---|---|
@@ -28,6 +27,25 @@ and a Dash dashboard.
 
 ![Rate of severe accidents per road type](figures/severe_rate_road_type.png)
 ![Number of accidents per hour and day of the week](figures/heatmap_hour_day.png)
+
+## Dashboard
+
+The dashboard was built with Dash and shows the team members and the dataset name in its header.
+It gives the four indicators of the project (accidents per state, severe accident rate and
+association rules, monthly forecast, K-Means hotspots) and three filters: **state**,
+**severity** and **period**. Every graph and KPI is recomputed when a filter changes.
+
+**Live version.** Run the last cell of the notebook (`main()`): the dashboard opens below the cell
+on Google Colab, or at http://127.0.0.1:8050 on a local computer.
+
+**Static snapshot.** [`docs/GOURIO_dashboard.html`](docs/GOURIO_dashboard.html) is an HTML export of the
+dashboard for the full dataset (all states, all severities, whole period). It is only a
+snapshot: the filters need the Python server, so they only work in the live version.
+The screenshots below show the filters at work.
+
+| No filter | State = CA, severity 3-4 | Period = 2020-2023 |
+|---|---|---|
+| ![All data](figures/dashboard_all.png) | ![California, severe accidents](figures/dashboard_ca_severe.png) | ![2020-2023](figures/dashboard_2020_2023.png) |
 
 ## How to run
 **Colab:** [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Erwanb10/US_Accidents_analysis/blob/main/notebooks/GOURIO_notebook.ipynb)
